@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EduPortal</string>
+    <string name="login_title">Student Login</string>
+    <string name="registration_title">Student Registration</string>
+    <string name="details_title">Registration Summary</string>
+    <string name="hint_student_id">Student ID</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="error_empty_id">Student ID is required</string>
+    <string name="error_empty_password">Password is required</string>
+    <string name="error_invalid_credentials">Invalid credentials. Please try again.</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_hobbies">Hobbies &amp; Skills</string>
+    <string name="label_hostel">Hostel Requirement</string>
+    <string name="btn_submit">SUBMIT REGISTRATION</string>
+    <string name="btn_logout">LOGOUT</string>
+    <string name="toggle_on">YES</string>
+    <string name="toggle_off">NO</string>
+</resources>

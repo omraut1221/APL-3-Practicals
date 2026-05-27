@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Component Demo"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ready"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#E0E0E0"
+        android:layout_marginBottom="30dp" />
+
+    <!-- Spinner -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1. Spinner"
+        android:textStyle="bold"
+        android:layout_marginBottom="5dp" />
+
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Alert Button -->
+    <Button
+        android:id="@+id/alertBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Show Alert"
+        android:backgroundTint="#FF9800"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Popup Button -->
+    <Button
+        android:id="@+id/popupBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. Show Popup"
+        android:backgroundTint="#9C27B0"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Toast Button -->
+    <Button
+        android:id="@+id/toastBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Show Toast"
+        android:backgroundTint="#F44336" />
+
+</LinearLayout>
